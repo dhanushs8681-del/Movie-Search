@@ -6,7 +6,7 @@ A modern, animated **Movie Search Application** built with **React**, **Tailwind
 
 ## 🌐 Live Demo
 
-🔗 **[Visit the App Here](#)**
+🔗 **[Visit the App Here](https://moviess-searcher.netlify.app)**
 
 ---
 
